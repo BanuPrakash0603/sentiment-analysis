@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.csv
+data/raw/*
+data/processed/*
+results/*.csv
+results/*.png
+results/*.joblib
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/.gitkeep
